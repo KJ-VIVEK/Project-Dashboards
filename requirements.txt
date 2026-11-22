@@ -1,1 +1,2 @@
 -r ExpenseTracker/requirements.txt
+-r HealthTracker/requirements.txt

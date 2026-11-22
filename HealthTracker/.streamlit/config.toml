@@ -1,0 +1,13 @@
+[server]
+port = 8504        # Asset Tracker 8502, Expense Tracker 8503
+
+[theme]
+primaryColor = "#1baf7a"
+baseRadius = "large"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

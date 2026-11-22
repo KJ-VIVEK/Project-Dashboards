@@ -20,3 +20,6 @@ __pycache__/
 # ---- local tooling (personal, not project code) ----
 .claude/
 .agents/
+
+# Health Tracker: fake demo database made by seed.py
+demo_data/
