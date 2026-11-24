@@ -1,0 +1,13 @@
+[server]
+port = 8505        # Asset 8502, Expense 8503, Health 8504
+
+[theme]
+primaryColor = "#2a78d6"
+baseRadius = "large"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
